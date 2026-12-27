@@ -1,0 +1,34 @@
+{
+  "id": "langchain-greenpt",
+  "version": "0.1.0",
+  "name": "GreenPT",
+  "lfx": {"compat": ["1"]},
+  "providers": [{
+    "name": "GreenPT",
+    "provider_id": "greenpt",
+    "metadata": {
+      "icon": "Bot",
+      "api_docs_url": "https://docs.greenpt.ai/models",
+      "variables": [{
+        "variable_name": "GreenPT API Key",
+        "variable_key": "GREENPT_API_KEY",
+        "required": true,
+        "is_secret": true,
+        "is_list": false,
+        "options": [],
+        "langchain_param": "api_key"
+      }],
+      "mapping": {"model_class": "ChatGreenPT", "model_param": "model"}
+    },
+    "model_class": {"module": "langchain_greenpt", "attr": "ChatGreenPT"},
+    "embedding": {
+      "class_name": "GreenPTEmbeddings",
+      "module": "langchain_greenpt",
+      "attr": "GreenPTEmbeddings",
+      "param_mapping_key": "GreenPT",
+      "param_mapping": {"model": "model", "api_key": "api_key"}
+    },
+    "catalog_loader": "langchain_greenpt.langflow:catalog",
+    "validator": "langchain_greenpt.langflow:validate_key"
+  }]
+}
