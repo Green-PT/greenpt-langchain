@@ -10,4 +10,6 @@ Use the [Python](python/README.md) or [JavaScript](js/README.md) helper to conne
 
 Clone the repository and follow the language-specific installation steps above. See [model access](https://docs.greenpt.ai/models) and [pricing](https://docs.greenpt.ai/pricing) before running the examples. The tests use simulated HTTP responses.
 
+The Python package also adds [GreenPT to Langflow’s model selectors](python/README.md#langflow) for chat and embeddings.
+
 Maintained by GreenPT. Development and testing included AI assistance.

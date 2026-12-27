@@ -12,6 +12,9 @@ requires-python = ">=3.10"
 dependencies = ["langchain-openai>=1.8.11,<2"]
 readme = "README.md"
 
+[project.entry-points."langflow.extensions"]
+greenpt = "langchain_greenpt"
+
 [project.urls]
 Repository = "https://github.com/Green-PT/greenpt-langchain"
 Documentation = "https://docs.greenpt.ai/models"
