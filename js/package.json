@@ -1,0 +1,32 @@
+{
+  "name": "langchain-greenpt",
+  "version": "0.1.0",
+  "description": "LangChain.js clients for GreenPT chat and embeddings",
+  "type": "module",
+  "exports": {
+    "types": "./index.d.ts",
+    "import": "./index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "peerDependencies": {
+    "@langchain/core": "^1.5.7"
+  },
+  "dependencies": {
+    "@langchain/openai": "^1.9.1"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Green-PT/greenpt-langchain.git",
+    "directory": "js"
+  }
+}
